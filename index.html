@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concurso Escolar BCRP 2025</title>
+    
+    <!-- 1. Carga de Tailwind CSS (CDN) -->
+<script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- 2. Enlace a archivo de estilos CSS personalizado -->
+<style type="text/css">
+@import url("style.css");
+</style>
+</head>
+<body class="antialiased">
+
+    <!-- Navbar --><nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-gray-100 card-shadow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Title --><a href="#hero" class="flex-shrink-0 flex items-center group">
+                    <div class="col-8 col-sm-8 col-md-5 p-0"><a href="https://www.bcrp.gob.pe/" target="_blank" rel="noopener"><img class="img-fluid" src="images/bcrp-logo.png" alt="Banco Central de Reserva del Perú"></a></div>
+					<div class="col-4 col-sm-4 col-md-3 p-0"><a href="/proyeccion-institucional/concurso-escolar-bcrp-2025.html" target="_blank" rel="noopener"><img class="img-fluid float-end" src="images/ce-logo.png" alt="Concurso Escolar del BCRP 2025"></a></div>
+                </a>
+
+                <!-- Desktop Menu --><div class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#que-es" class="text-gray-600 hover:text-[--color-accent] transition duration-150">Inicio</a>
+                    <a href="#como-participar" class="text-gray-600 hover:text-[--color-accent] transition duration-150">Bases</a>
+                    <a href="#fechas" class="text-gray-600 hover:text-[--color-accent] transition duration-150">Fechas Importantes</a>
+                </div>
+
+                <!-- Mobile Menu Button (uses simple JS for toggle) --><button id="mobile-menu-button" class="md:hidden p-2 rounded-md text-gray-700 hover:text-white hover:bg-[--color-primary] transition duration-150">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel --><div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 flex flex-col items-start">
+                <a href="#que-es" class="text-gray-600 hover:bg-gray-50 hover:text-[--color-primary] block px-3 py-2 rounded-md text-base font-medium transition w-full">Inicio</a>
+                <a href="#como-participar" class="text-gray-600 hover:bg-gray-50 hover:text-[--color-primary] block px-3 py-2 rounded-md text-base font-medium transition w-full">Requisitos</a>
+                <a href="#temas" class="text-gray-600 hover:bg-gray-50 hover:text-[--color-primary] block px-3 py-2 rounded-md text-base font-medium transition w-full">Temas</a>
+                <a href="#criterios" class="text-gray-600 hover:bg-gray-50 hover:text-[--color-primary] block px-3 py-2 rounded-md text-base font-medium transition w-full">Criterios</a> <!-- Enlace a nueva sección -->
+                <a href="#material" class="text-gray-600 hover:bg-gray-50 hover:text-[--color-primary] block px-3 py-2 rounded-md text-base font-medium transition w-full">Material a entregar</a>
+                <a href="#ruta" class="text-gray-600 hover:bg-gray-50 hover:text-[--color-primary] block px-3 py-2 rounded-md text-base font-medium transition w-full">Envío de material</a>
+                <a href="#premios" class="text-gray-600 hover:bg-gray-50 hover:text-[--color-primary] block px-3 py-2 rounded-md text-base font-medium transition w-full">Premios</a>
+                <a href="#fechas" class="text-gray-600 hover:bg-gray-50 hover:text-[--color-primary] block px-3 py-2 rounded-md text-base font-medium transition w-full">Fechas</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section --><header id="hero" class="relative py-20 sm:py-32 overflow-hidden hero-bg">
+        <!-- Dark Overlay --><div class="absolute inset-0 bg-black/40"></div>
+        <!-- Light pattern effect --><div class="absolute inset-0 opacity-10 bg-repeat z-10" style="background-image: url('data:image/svg+xml;utf8,<svg width=\'100\' height=\'100\' viewBox=\'0 0 100 100\' xmlns=\'http://www.w3.org/2000/svg\'><circle cx=\'10\' cy=\'10\' r=\'2\' fill=\'%23FFFFFF\'/></svg>')"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20 text-center">
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-4">
+                <span class="block"><span class="text-[--color-accent-2]">Concurso Escolar</span> BCRP 2026</span>
+            </h1>
+            <p class="mt-4 text-xl sm:text-2xl text-gray-300 max-w-3xl mx-auto">
+                ¡Demuestra tu talento en economía y finanzas!
+            </p>
+            <div class="mt-10">
+                <a href="https://ejemplo.com/inscripcion" target="_blank" class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-lg font-bold rounded-full shadow-lg text-[--color-primary] bg-white hover:bg-gray-100 transition duration-300 transform hover:scale-105 active:scale-95">
+                    ¡Inscríbete Ahora!
+                    <svg class="ml-2 w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content --><main>
+        <!-- 1. ¿Qué es el Concurso? --><section id="que-es" class="py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text-[--color-primary]">
+                    <span class="block">Economía y Creatividad</span>
+                    <div class="accent-underline mx-auto"></div>
+                </h2>
+                <p class="text-lg text-[--color-text] text-center max-w-4xl mx-auto mb-12">
+                    El BCRP te invita a crear un video demostrando tus conocimientos en economía. No necesitas ser un experto, ¡solo tener grandes ideas!
+                </p>
+
+                <!-- TARJETAS DE DESCARGA (BASES Y AFICHE) -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto text-center">
+                    <!-- Download Card 1: Bases (PDF) -->
+                    <a href="https://ejemplo.com/reglas" target="_blank" class="block p-8 bg-white rounded-xl card-shadow border-b-4 border-[--color-accent] transform hover:scale-[1.02] hover:shadow-xl transition duration-300 group">
+                        <svg class="w-12 h-12 mx-auto mb-4 text-[--color-primary]  transition" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2-12H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2z"></path></svg>
+                        <h3 class="text-xl font-bold mb-2 text-[--color-primary] group-hover:text-gray-800">Descarga las Bases Oficiales</h3>
+                        <p class="text-gray-500 text-sm font-medium">Contiene el reglamento completo, criterios de evaluación y cronograma detallado.</p>
+                        <span class="mt-3 inline-block text-xs font-semibold text-white bg-[--color-primary] group-hover:bg-[--color-accent] group-hover:text-[--color-primary] rounded-full px-3 py-1 transition duration-300">
+                            Descargar PDF
+                        </span>
+                    </a>
+
+                    <!-- Download Card 2: Afiche (Poster) -->
+                    <a href="https://ejemplo.com/afiche_concurso.pdf" target="_blank" class="block p-8 bg-white rounded-xl card-shadow border-b-4 border-[--color-accent-2] transform hover:scale-[1.02] hover:shadow-xl transition duration-300 group">
+                        <svg class="w-12 h-12 mx-auto mb-4 text-[--color-primary]  transition" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                        <h3 class="text-xl font-bold mb-2 text-[--color-primary] group-hover:text-gray-800">Afiche Promocional del Concurso</h3>
+                        <p class="text-gray-500 text-sm font-medium">Descarga e imprime este afiche para difundir la participación en tu institución educativa.</p>
+                        <span class="mt-3 inline-block text-xs font-semibold text-white bg-[--color-primary] group-hover:bg-[--color-accent-2] group-hover:text-[--color-primary] rounded-full px-3 py-1 transition duration-300">
+                            Descargar Afiche
+                        </span>
+                    </a>
+                </div>
+                <!-- FIN DE TARJETAS -->
+            </div>
+        </section>
+
+        <!-- 2. Requisitos de Participación --><section id="como-participar" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text-[--color-primary]">
+                    <span class="block">Requisitos de Participación</span>
+                    <div class="accent-underline mx-auto"></div>
+                </h2>
+                <p class="text-lg text-[--color-text] text-center max-w-4xl mx-auto mb-12">
+                    El concurso está dirigido a instituciones educativas de secundaria a nivel nacional que deseen impulsar el desarrollo de la cultura económico-financiera de sus estudiantes.
+                </p>
+
+                <!-- New content focusing on team structure and requirements --><div class="max-w-3xl mx-auto p-8 rounded-xl bg-gray-50 border-2 border-[--color-accent] card-shadow">
+                    <h3 class="text-2xl font-bold text-[--color-primary] mb-4 flex items-center">
+                        <svg class="w-6 h-6 mr-3 text-[--color-primary]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-5m-1.5-3a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                        Estructura de los Equipos
+                    </h3>
+                    <ul class="space-y-4 text-gray-700 text-base list-disc pl-6">
+                        <li>
+                            <span class="font-bold">Integrantes:</span> Equipos constituidos por <strong>tres estudiantes</strong> que cursen <strong>cuarto o quinto grado</strong> de educación secundaria.
+                        </li>
+                        <li>
+                            <span class="font-bold">Asesoría:</span> Cada equipo debe contar con un <strong>docente asesor</strong> de la institución educativa.
+                        </li>
+                        <li>
+                            <span class="font-bold">Flexibilidad:</span> Las instituciones educativas pueden participar con <strong>varios equipos</strong>, y un docente puede asesorar a más de un equipo.
+                        </li>
+                        <li>
+                            <span class="font-bold">Inscripción Oficial:</span> Los equipos serán inscritos por el <strong>director o directora</strong> de la institución educativa, quien garantiza la idoneidad del material presentado.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2.1 Temas del Video --><section id="temas" class="py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text-[--color-primary]">
+                    <span class="block">Temas Centrales</span>
+                    <div class="accent-underline mx-auto"></div>
+                </h2>
+                <p class="text-lg text-[--color-text] text-center max-w-4xl mx-auto mb-8">
+                    El video didáctico debe explicar uno o varios de los siguientes temas clave sobre la estabilidad monetaria en el Perú.
+                </p>
+
+                <div class="max-w-3xl mx-auto p-8 rounded-xl bg-white card-shadow border-2 border-[--color-accent]">
+                    <ul class="space-y-3 text-gray-700 text-base list-disc pl-6 marker:text-[--color-primary]">
+                        <li>Perú: 28 años de inflación de un dígito.</li>
+                        <li>Requisitos para alcanzar una inflación baja y estable.</li>
+                        <li>Importancia de una inflación baja y estable para crecer y generar empleo.</li>
+                    </ul>
+
+                    <div class="mt-8 pt-4 border-t border-gray-200">
+                        <h4 class="font-bold text-[--color-primary] mb-2 flex items-center">
+                            <svg class="w-5 h-5 mr-2 text-[--color-accent]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.872a4 4 0 00-.002-5.657 4 4 0 00-5.658-.002l-4 4a4 4 0 005.656 5.656l1.102-1.101m4.872-1.87l1.101 1.102a4 4 0 105.656-5.656l-4-4a4 4 0 00-5.656 0l-1.102 1.101"></path></svg>
+                            Lecturas de Interés y Referencia:
+                        </h4>
+                        <ul class="space-y-1 text-sm text-gray-600 list-disc pl-6">
+                            <li><a href="https://www.bcrp.gob.pe/docs/Publicaciones/Revista-Moneda/moneda-201/moneda-201-01.pdf" style="text-decoration-line: underline">Perú alcanza récord histórico de inflación continua de un dígito.</a></li>
+                            <li><a href="https://www.bcrp.gob.pe/docs/Publicaciones/Revista-Moneda/moneda-201/moneda-201-01.pdf" style="text-decoration-line: underline">28 años de inflación de un solo dígito, reflejo de la autonomía del BCRP.</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- NEW SECTION: Criterios de Evaluación --><section id="criterios" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text-[--color-primary]">
+                    <span class="block">Criterios de Evaluación</span>
+                    <div class="accent-underline mx-auto"></div>
+                </h2>
+                <p class="text-lg text-[--color-text] text-center max-w-4xl mx-auto mb-12">
+                    Tu proyecto será evaluado en base a tres pilares fundamentales: Conocimiento, Análisis y Creatividad.
+                </p>
+
+                <div class="max-w-4xl mx-auto space-y-8">
+                    <!-- Criterio 1: Comprensión y Conceptos --><div class="flex flex-col md:flex-row items-start p-6 bg-gray-50 rounded-xl card-shadow border-l-4 border-[--color-accent]">
+                        <div class="flex-shrink-0 mr-4 text-[--color-primary]">
+                            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5s3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18s-3.332.477-4.5 1.253"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-[--color-primary] mb-1">Dominio Conceptual y Teórico</h3>
+                            <p class="text-gray-700">
+                                Capacidad de comprensión de los conceptos y variables económicas relacionadas al tema, demostrando un pensamiento crítico y un manejo adecuado de la información utilizada.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Criterio 2: Pensamiento Crítico y Análisis --><div class="flex flex-col md:flex-row items-start p-6 bg-gray-50 rounded-xl card-shadow border-l-4 border-[--color-primary]">
+                        <div class="flex-shrink-0 mr-4 text-[--color-primary]">
+                            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M18 12h.01M16.364 18.364l.707.707M2.5 13.91l2.5 4.54a2 2 0 003.54 0l3.54-6.36a2 2 0 00-.54-2.8l-3.54-2.8a2 2 0 00-2.54-.54L2.5 13.91z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-[--color-primary] mb-1">Vínculo con la Realidad</h3>
+                            <p class="text-gray-700">
+                                El contenido debe reflejar las vivencias de los estudiantes, reflejar una adecuada comprensión de los fenómenos económicos y de las decisiones y acciones del BCRP, cuando corresponda.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Criterio 3: Vivencia y Pertinencia --><div class="flex flex-col md:flex-row items-start p-6 bg-gray-50 rounded-xl card-shadow border-l-4 border-[--color-accent-2]">
+                        <div class="flex-shrink-0 mr-4 text-[--color-primary]">
+                            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h-2m2 0h2M14 10v2m2-2v2m0 0h-2m2 0h-2m-2 2h2m-2 0h2m-2 0v2m2-2v2M4 7h16M7 10h10v10H7V10z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-[--color-primary] mb-1">Creatividad e innovación</h3>
+                            <p class="text-gray-700">
+                                Los alumnos deberán mostrar de manera creativa y didáctica los conceptos económicos relacionados al tema.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 2.2 Material a Entregar --><section id="material" class="py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text-[--color-primary]">
+                    <span class="block">Especificaciones y Envío del Material</span>
+                    <div class="accent-underline mx-auto"></div>
+                </h2>
+                <p class="text-lg text-[--color-text] text-center max-w-4xl mx-auto mb-12">
+                    Asegúrate de que tu video cumpla con todos los requerimientos técnicos y de contenido.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                    <!-- Technical Specs --><div class="p-8 bg-gray-50 rounded-xl card-shadow border-t-4 border-[--color-accent]">
+                        <h3 class="text-2xl font-bold text-[--color-primary] mb-4 flex items-center">
+                            <svg class="w-6 h-6 mr-3 text-[--color-primary]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                            Especificaciones Técnicas
+                        </h3>
+                        <ul class="space-y-2 text-gray-700 text-base">
+                            <li class="flex justify-between items-center py-1 border-b border-gray-200">
+                                <span class="font-medium">Duración Máxima:</span>
+                                <span class="font-bold text-[--color-primary]">3 minutos</span>
+                            </li>
+                            <li class="flex justify-between items-center py-1 border-b border-gray-200">
+                                <span class="font-medium">Peso Máximo:</span>
+                                <span class="font-bold text-[--color-primary]">80 MB</span>
+                            </li>
+                            <li class="flex justify-between items-center py-1">
+                                <span class="font-medium">Formato Requerido:</span>
+                                <span class="font-bold text-[--color-primary]">MP4</span>
+                            </li>
+                        </ul>
+                        <p class="mt-4 text-sm text-gray-500">
+                            <span class="font-bold">Plazo de Envío:</span> Del <strong>1 de marzo al 14 de agosto de 2026</strong> a través del Portal Institucional del BCRP.
+                        </p>
+                    </div>
+
+                    <!-- Content & Legal Specs --><div class="p-8 bg-gray-50 rounded-xl card-shadow border-t-4 border-[--color-accent-2]">
+                        <h3 class="text-2xl font-bold text-[--color-primary] mb-4 flex items-center">
+                            <svg class="w-6 h-6 mr-3 text-[--color-primary]" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                            Consideraciones de Contenido
+                        </h3>
+                        <ul class="space-y-3 text-gray-700 text-base list-disc pl-6 marker:text-gray-500">
+                            <li>Los autores deben señalar las <span class="font-bold">fuentes de información</span> utilizadas al final del video.</li>
+                            <li>El Director(a) gestionará la <span class="font-bold">obtención de permisos</span> de los estudiantes (manejo de datos, cesión de derechos de uso al BCRP y permisos de viaje de los padres si el grupo es finalista).</li>
+                        </ul>
+                        <div class="mt-6 p-4 bg-red-100 border border-red-300 rounded-lg text-sm text-red-800">
+                            <p class="font-bold mb-1 flex items-center">
+                                <svg class="w-4 h-4 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.398 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                                Causales de Descalificación (<span class="font-bold">Prohibido</span>):
+                            </p>
+                            <ul class="list-disc pl-5 space-y-1">
+                                <li>Contenido que pueda revelar el <span class="font-bold">anonimato</span> del colegio (diálogos, imágenes o créditos).</li>
+                                <li>Videos que incluyan marcas de agua.</li>
+                                <li>Propaganda o mención explícita a marcas comerciales o empresas.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Ruta del Campeón (How to participate) --><section id="ruta" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text-[--color-primary]">
+                    <span class="block">Ruta de Envío de Proyectos</span>
+                    <div class="accent-underline mx-auto"></div>
+                </h2>
+                <p class="text-lg text-[--color-text] text-center max-w-4xl mx-auto mb-12">
+                    Pon en marcha tu proyecto ¡No esperes más!
+                </p>
+
+                <div class="relative max-w-4xl mx-auto">
+                    <!-- Timeline Line for Desktop --><div class="hidden sm:block absolute h-full w-0.5 bg-[--color-accent] left-1/2 transform -translate-x-1/2 top-0"></div>
+
+                    <!-- Step 1 -->
+					<div class="flex flex-col sm:flex-row sm:justify-between items-center w-full py-4">
+                        <a href="https://ejemplo.com/inscripcion" target="_blank" class="w-full sm:w-1/2 sm:pr-8 text-center sm:text-right order-2 sm:order-1">
+                            <div class="p-6 bg-gray-50 rounded-xl card-shadow transform hover:shadow-xl transition duration-300">
+                                <h3 class="text-2xl font-bold text-[--color-primary]">1. ¡Inscríbete!</h3>
+                                <p class="mt-2 text-gray-600 text-sm">Pide a tu director registrar a tu equipo en la plataforma oficial del BCRP.</p>
+                            </div>
+                        </a>
+															
+                        <div class="w-10 h-10 rounded-full bg-[--color-accent] text-[--color-primary] font-bold flex items-center justify-center z-10 my-4 sm:my-0 order-1 sm:order-2 ring-4 ring-white shadow-lg" style="color: white">1</div>
+                        <div class="w-full sm:w-1/2 sm:pl-8 order-3"></div>
+                    </div>
+					
+					<!-- Step 2 -->
+					<div class="flex flex-col sm:flex-row sm:justify-between items-center w-full py-4">
+                        <div class="w-full sm:w-1/2 sm:pr-8 order-1"></div>
+                        <div class="w-10 h-10 rounded-full bg-[--color-accent] text-[--color-primary] font-bold flex items-center justify-center z-10 my-4 sm:my-0 order-1 ring-4 ring-white shadow-lg" style="color: white">2</div>
+                        <a href="#temas" class="w-full sm:w-1/2 sm:pl-8 text-center sm:text-left order-2 sm:order-3">
+                            <div class="p-6 bg-gray-50 rounded-xl card-shadow transform hover:shadow-xl transition duration-300">
+                                <h3 class="text-2xl font-bold text-[--color-primary]">2. Investiga</h3>
+                                <p class="mt-2 text-gray-600 text-sm">Escoge el tema y revisa nuestros materiales de apoyo para informarte.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Step 3 -->
+					<div class="flex flex-col sm:flex-row sm:justify-between items-center w-full py-4">
+                        <div class="w-full sm:w-1/2 sm:pr-8 text-center sm:text-right order-2 sm:order-1">
+                            <div class="p-6 bg-gray-50 rounded-xl card-shadow transform hover:shadow-xl transition duration-300">
+                                <h3 class="text-2xl font-bold text-[--color-primary]" >3. Crea tu Propuesta</h3>
+                                <p class="mt-2 text-gray-600 text-sm">Graba tu video con creatividad y precisión.</p>
+                            </div>
+                        </div>
+                        <div class="w-10 h-10 rounded-full bg-[--color-accent] text-[--color-primary] font-bold flex items-center justify-center z-10 my-4 sm:my-0 order-1 sm:order-2 ring-4 ring-white shadow-lg" style="color: white">3</div>
+                        <div class="w-full sm:w-1/2 sm:pl-8 order-3"></div>
+                    </div>
+
+
+
+
+                    <!-- Step 4 -->
+						<div class="flex flex-col sm:flex-row sm:justify-between items-center w-full py-4">
+                        <div class="w-full sm:w-1/2 sm:pr-8 order-1"></div>
+                        <div class="w-10 h-10 rounded-full bg-[--color-accent] text-[--color-primary] font-bold flex items-center justify-center z-10 my-4 sm:my-0 order-1 ring-4 ring-white shadow-lg" style="color: white">4</div>
+                        <div class="w-full sm:w-1/2 sm:pl-8 text-center sm:text-left order-2 sm:order-3">
+                            <div class="p-6 bg-gray-50 rounded-xl card-shadow transform hover:shadow-xl transition duration-300">
+                                <h3 class="text-2xl font-bold text-[--color-primary]">4. ¡Súbelo y Gana!</h3>
+                                <p class="mt-2 text-gray-600 text-sm">Sube tu trabajo final a la plataforma antes de la fecha límite y espera los resultados.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Premios (The Hook) --><section id="premios" class="py-16 sm:py-24 bg-[--color-primary]/95">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text--color-primary">
+                    <span class="block">¡Premios que Impulsarán tu Futuro!</span>
+                    <div class="accent-underline mx-auto bg-[--color-accent]"></div>
+                </h2>
+                <p class="text-lg text--color-text text-center max-w-4xl mx-auto mb-12">
+                    Reconocimiento, tecnología y oportunidades esperan a los equipos ganadores.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Prize Card 1 (1st Place) --><div class="bg-white p-6 rounded-xl card-shadow text-center border-t-4 border-[gold] transform hover:scale-[1.03] transition duration-300">
+                        <span class="text-4xl mb-4 block" role="img" aria-label="Trophy">🏆</span>
+                        <h3 class="text-2xl font-bold text-[--color-primary] mb-2">Primer Puesto</h3>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li class="font-bold">A cada estudiante (3) y docente asesor:</li>
+                            <li>Tres mil soles a cada uno.</li>
+                            <li class="font-bold">Al colegio:</li>
+							<li>Laptop y proyector.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Prize Card 2 (2nd Place) --><div class="bg-white p-6 rounded-xl card-shadow text-center border-t-4 border-gray-400 transform hover:scale-[1.03] transition duration-300">
+                        <span class="text-4xl mb-4 block" role="img" aria-label="Computer">💻</span>
+                        <h3 class="text-2xl font-bold text-[--color-primary] mb-2">Segundo Puesto</h3>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li class="font-bold">A cada estudiante (3) y docente asesor:</li>
+                            <li>Dos mil soles a cada uno.</li>
+                            <li class="font-bold">Al colegio:</li>
+							<li>Laptop y proyector.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Prize Card 3 (3rd Place) --><div class="bg-white p-6 rounded-xl card-shadow text-center border-t-4 border-yellow-700 transform hover:scale-[1.03] transition duration-300">
+                        <span class="text-4xl mb-4 block" role="img" aria-label="Book">📚</span>
+                        <h3 class="text-2xl font-bold text-[--color-primary] mb-2">Tercer Puesto</h3>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li class="font-bold">A cada estudiante (3) y docente asesor:</li>
+                            <li>Un mil quinientos soles a cada uno.</li>
+                            <li class="font-bold">Al colegio:</li>
+							<li>Laptop y proyector.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Fechas Clave (Timeline/Dates) -->
+	<section id="fechas" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-center mb-4 text-[--color-primary]">
+                    <span class="block">Cronograma</span>
+                    <div class="accent-underline mx-auto"></div>
+                </h2>
+                <p class="text-lg text-[--color-text] text-center max-w-4xl mx-auto mb-12">
+                    ¡Marca tu calendario! No te pierdas ninguna fecha importante.
+                </p>
+
+                <div class="max-w-3xl mx-auto space-y-6">
+                    <!-- Date Event 1 --><div class="flex items-start bg-white p-4 rounded-xl card-shadow">
+                        <div class="flex-shrink-0 w-20 text-center">
+                            <p class="text-2xl font-extrabold text-[--color-accent]">01</p>
+                            <p class="text-xs text-gray-500">ABRIL</p>
+                        </div>
+                        <div class="ml-4 border-l-2 border-[--color-accent] pl-4">
+                            <h3 class="text-xl font-bold text-[--color-primary]">Apertura de Inscripciones</h3>
+                            <p class="text-gray-600 text-sm">Comienza tu registro en línea. ¡No lo dejes para el final! <p class="text-gray-600 text-sm"><strong>(No es necesario tener listo tu video)</strong></p></p>
+                        </div>
+                    </div>
+                    <!-- Date Event 2 --><div class="flex items-start bg-white p-4 rounded-xl card-shadow">
+                        <div class="flex-shrink-0 w-20 text-center">
+                            <p class="text-2xl font-extrabold text-[--color-accent-2]">31</p>
+                            <p class="text-xs text-gray-500">AGOSTO</p>
+                        </div>
+                        <div class="ml-4 border-l-2 border-[--color-accent-2] pl-4">
+                            <h3 class="text-xl font-bold text-[--color-primary]">Cierre de Recepción de Trabajos</h3>
+                            <p class="text-gray-600 text-sm font-semibold">¡Último día para subir tu video!</p>
+                        </div>
+                    </div>
+                    <!-- Date Event 3 --><div class="flex items-start bg-white p-4 rounded-xl card-shadow">
+                        <div class="flex-shrink-0 w-20 text-center">
+                            <p class="text-2xl font-extrabold text-[--color-accent]">20</p>
+                            <p class="text-xs text-gray-500">SETIEMBRE</p>
+                        </div>
+                        <div class="ml-4 border-l-2 border-[--color-accent] pl-4">
+                            <h3 class="text-xl font-bold text-[--color-primary]">Anuncio de Semifinalistas</h3>
+                            <p class="text-gray-600 text-sm">¡Los 10 mejores! Publicación de los resultados en la web oficial.</p>
+                        </div>
+                        </div>
+                    <!-- Date Event 4 --><div class="flex items-start bg-white p-4 rounded-xl card-shadow">
+                        <div class="flex-shrink-0 w-20 text-center">
+                            <p class="text-2xl font-extrabold text-[--color-accent-2]">20</p>
+                            <p class="text-xs text-gray-500">OCTUBRE</p>
+                        </div>
+                        <div class="ml-4 border-l-2 border-[--color-accent-2] pl-4">
+                            <h3 class="text-xl font-bold text-[--color-primary]">Anuncio de Finalistas</h3>
+                            <p class="text-gray-600 text-sm">¡Los 3 mejores! Nos acompañarán en la premiación.</p>
+                        </div>
+                        </div>
+                    <!-- Date Event 5 --><div class="flex items-start bg-white p-4 rounded-xl card-shadow">
+                        <div class="flex-shrink-0 w-20 text-center">
+                            <p class="text-2xl font-extrabold text-[--color-accent]">20</p>
+                            <p class="text-xs text-gray-500">NOVIEMBRE</p>
+                        </div>
+                        <div class="ml-4 border-l-2 border-[--color-accent] pl-4">
+                            <h3 class="text-xl font-bold text-[--color-primary]">Premiación</h3>
+                            <p class="text-gray-600 text-sm">Gran evento en la ciudad de Lima ¡Felicitaciones ganadores!</p>
+                        </div>
+                        </div>
+                </div>
+
+                <div class="mt-12 text-center">
+                    <a href="https://ejemplo.com/reglas" target="_blank" class="inline-flex items-center text-[--color-primary] hover:text-[--color-accent] font-medium transition duration-300 border-b-2 border-transparent hover:border-[--color-accent]">
+                        Descargar Bases Oficiales (PDF)
+                        <svg class="ml-1 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer --><footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-2xl font-extrabold text-[--color-accent] mb-2">BCRP</p>
+            <p class="text-gray-400 text-sm mb-4">
+                © 2025 Banco Central de Reserva del Perú. Todos los derechos reservados.
+            </p>
+            <div class="space-x-4 text-sm font-medium">
+                <a href="#hero" class="text-gray-400 hover:text-white transition">Inicio</a>
+                <a href="mailto:concurso@bcrp.gob.pe" class="text-gray-400 hover:text-white transition">Contacto</a>
+                <a href="https://www.bcrp.gob.pe/" target="_blank" class="text-gray-400 hover:text-white transition">Web BCRP</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 3. Enlace a nuestro archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

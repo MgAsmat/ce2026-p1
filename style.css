@@ -1,0 +1,51 @@
+/* Importa la fuente Barlow desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/* Variables CSS para facilitar la gestión de colores en Tailwind */
+:root {
+    --color-primary: #121212; 
+    --color-accent: #2474ba; 
+	--color-accent-2: #c6d300; 
+    --color-text: #1F2937; 
+}
+
+/* Blue #2474ba */
+/* Green #c6d300 */
+/* Black #121212 */
+
+
+body {
+    /* Fuente Barlow aplicada al cuerpo */
+    font-family: 'Barlow', sans-serif;
+    color: var(--color-text);
+    background-color: #F8FAFC; /* Light Blue-Gray background */
+}
+
+/* Estilo para asegurar el smooth scroll en todo el documento */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom shadows for a modern, lifted look (Aplicado en Navbar y Tarjetas) */
+.card-shadow {
+    box-shadow: 0 10px 30px -5px rgba(0, 51, 102, 0.1), 0 4px 6px -2px rgba(0, 51, 102, 0.05);
+}
+
+/* Custom accent line for headers */
+.accent-underline {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: var(--color-accent);
+    margin-top: 8px;
+    border-radius: 9999px;
+}
+
+/* Hero image styling */
+.hero-bg {
+    background-image: url('images/ce-2026-portada.png'); /* Placeholder image - replace with a relevant one! */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
